@@ -1,7 +1,6 @@
 # 🧪 Meus Estudos no TryHackMe
 
 **Autor:** Bryan Baruk Neri de Oliveira
-
 **Plataforma:** [TryHackMe](https://tryhackme.com)  
 **Nick no TryHackMe:** bryanbaruck  
 
