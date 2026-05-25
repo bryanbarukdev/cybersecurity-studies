@@ -1,8 +1,8 @@
 # 🧪 Meus Estudos no TryHackMe
 
-**Autor:** [SEU NOME]  
+**Autor:** Bryan Baruk Neri de Oliveira 
 **Plataforma:** [TryHackMe](https://tryhackme.com)  
-**Nick no TryHackMe:** [SEU NICK]  
+**Nick no TryHackMe:** bryanbaruck  
 
 ---
 
@@ -62,7 +62,7 @@ Cada sala concluída gera um arquivo `.md` com:
 
 ## 🔗 Links úteis
 
-- [Meu perfil no TryHackMe](https://tryhackme.com/p/[SEU NICK])
+- [Meu perfil no TryHackMe](https://tryhackme.com/p/bryanbaruck)
 - [Playlist com minhas anotações](.)
 
 ---
